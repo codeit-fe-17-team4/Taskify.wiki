@@ -1,4 +1,3 @@
-# VSCode 설정
 ## 1. extension 설치
 - `Tailwind CSS IntelliSense`
 - `Prettier - Code formatter`
