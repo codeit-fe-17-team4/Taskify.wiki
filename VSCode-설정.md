@@ -12,7 +12,10 @@
 "javascript.preferences.importModuleSpecifier": "non-relative",
 "editor.defaultFormatter": "esbenp.prettier-vscode",
 "editor.formatOnSave": true,
-"eslint.format.enable": true
+"eslint.format.enable": true,
+"editor.codeActionsOnSave": {
+  "source.fixAll.eslint": true
+}
 ```
 > [!NOTE]
 > 1. import시 별칭 '@'으로 지정된 경로를 가져오는 설정
